@@ -1,0 +1,14 @@
+.pio/
+
+# PlatformIO output and generated IDE configuration
+.pio/
+.vscode/*
+!.vscode/extensions.json
+# Local backups and credentials
+*.bak
+.env
+.env.*
+.DS_Store
+
+# Private Wi-Fi access-point settings
+include/wifi_credentials.h
